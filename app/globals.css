@@ -1,1 +1,5 @@
 @import "tailwindcss";
+
+:where(html, [lang]):lang(en) { font-family: var(--font-en), sans-serif; }
+:where(html, [lang]):lang(gu) { font-family: var(--font-gu), sans-serif; }
+:where(html, [lang]):lang(hi) { font-family: var(--font-hi), sans-serif; }

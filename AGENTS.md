@@ -15,6 +15,8 @@ Preserve approved requirements and original colour tokens. Apply the component-s
 
 ## Architecture and reuse
 
+- Use Bun as the package manager for installs, dependency changes and project scripts. Keep bun.lock current.
+
 - Use Next.js App Router with a root `app/` directory, TypeScript and server-side Route Handlers for Google Places. Prefer Server Components for reading and rendering data. Limit client boundaries to interactions and browser APIs that require them.
 - Inspect existing components and shared logic before adding code. Reuse or extend the documented component contracts and centralized tokens. Avoid arbitrary styling, duplicate components and unnecessary dependencies.
 - Keep normalization, category queries, coverage matching, validation and distance calculations independent of UI, DOM and Next.js APIs. Keep data contracts, translations and tokens portable to the future React Native + Expo client.
