@@ -1,0 +1,12 @@
+{
+  "base": 4,
+  "layoutGrid": 8,
+  "scale": [4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96],
+  "padding": { "mobile": 16, "tablet": 24, "desktop": 32 },
+  "sectionGap": { "mobile": 32, "tablet": 40, "desktop": 48 },
+  "gridGap": { "mobile": 12, "tablet": 16, "desktop": 24 },
+  "headerHeight": { "mobile": 64, "tablet": 64, "desktop": 72 },
+  "touchTarget": 48,
+  "emergencyButton": 56,
+  "maxContentWidth": 1280
+}

@@ -1,0 +1,32 @@
+{
+  "fontFamilies": {
+    "english": "Inter",
+    "gujarati": "Noto Sans Gujarati",
+    "hindi": "Noto Sans Devanagari"
+  },
+  "fontWeights": {
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600,
+    "bold": 700
+  },
+  "lineHeights": {
+    "heading": 1.3,
+    "english": 1.5,
+    "gujarati": 1.7,
+    "hindi": 1.7
+  },
+  "styles": {
+    "display": { "fontSize": { "desktop": 48, "mobile": 32 } },
+    "h1": { "fontSize": { "desktop": 36, "mobile": 28 } },
+    "h2": { "fontSize": { "desktop": 28, "mobile": 24 } },
+    "h3": { "fontSize": { "desktop": 24, "mobile": 20 } },
+    "h4": { "fontSize": { "desktop": 20, "mobile": 18 } },
+    "subtitle": { "fontSize": { "desktop": 18, "mobile": 16 } },
+    "body": { "fontSize": { "desktop": 16, "mobile": 16 } },
+    "small": { "fontSize": { "desktop": 14, "mobile": 14 } },
+    "caption": { "fontSize": { "desktop": 12, "mobile": 12 } },
+    "button": { "fontSize": { "desktop": 14, "mobile": 14 }, "fontWeight": 600 },
+    "emergencyNumber": { "fontSize": { "desktop": 40, "mobile": 32 } }
+  }
+}

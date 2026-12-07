@@ -1,0 +1,16 @@
+{
+  "primary": "#304FFE",
+  "primaryVariant": "#1A237E",
+  "primaryLight": "#E8EAFE",
+  "secondary": "#FF9100",
+  "secondaryVariant": "#E65100",
+  "secondaryLight": "#FFF3E0",
+  "background": "#F7F8FC",
+  "surface": "#FFFFFF",
+  "error": "#B71C1C",
+  "onPrimary": "#FFFFFF",
+  "onSecondary": "#171717",
+  "onBackground": "#212121",
+  "onSurface": "#212121",
+  "onError": "#FFFFFF"
+}
