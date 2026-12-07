@@ -1,0 +1,47 @@
+[
+  {
+    "id": "emergency",
+    "title": {
+      "en": "Understanding emergency number 112",
+      "gu": "ઇમરજન્સી નંબર 112 વિશે જાણો",
+      "hi": "आपातकालीन नंबर 112 को समझें"
+    },
+    "summary": {
+      "en": "Learn how India’s emergency response system connects callers with police, fire and medical services.",
+      "gu": "ભારતની ઇમરજન્સી સેવા કૉલ કરનારને પોલીસ, અગ્નિશામક દળ અને તબીબી સેવાઓ સાથે કેવી રીતે જોડે છે તે જાણો.",
+      "hi": "जानें कि भारत की आपातकालीन सेवा कॉल करने वालों को पुलिस, दमकल और चिकित्सा सेवाओं से कैसे जोड़ती है।"
+    },
+    "sourceUrl": "https://www.mha.gov.in/emergency-response-support-system-erss",
+    "sourceLanguage": "en"
+  },
+  {
+    "id": "fraud",
+    "title": {
+      "en": "Reporting financial cyber fraud",
+      "gu": "નાણાકીય સાયબર છેતરપિંડીની જાણ કરવી",
+      "hi": "वित्तीय साइबर धोखाधड़ी की सूचना देना"
+    },
+    "summary": {
+      "en": "Check which transaction details and documents to gather before making a complaint.",
+      "gu": "ફરિયાદ કરતાં પહેલાં વ્યવહારની કઈ વિગતો અને દસ્તાવેજો તૈયાર રાખવા તે જુઓ.",
+      "hi": "शिकायत दर्ज करने से पहले जानें कि लेनदेन की कौन सी जानकारी और दस्तावेज़ तैयार रखें।"
+    },
+    "sourceUrl": "https://www.cybercrime.gov.in/webform/Crime_AuthoLogin.aspx",
+    "sourceLanguage": "en"
+  },
+  {
+    "id": "legal",
+    "title": {
+      "en": "Accessing free legal aid in Gujarat",
+      "gu": "ગુજરાતમાં મફત કાનૂની સહાય મેળવવી",
+      "hi": "गुजरात में निःशुल्क कानूनी सहायता पाना"
+    },
+    "summary": {
+      "en": "Find out who can apply and where district and taluka legal services are available.",
+      "gu": "કોણ અરજી કરી શકે અને જિલ્લા તથા તાલુકા સ્તરે કાનૂની સેવા ક્યાં મળે છે તે જાણો.",
+      "hi": "जानें कि कौन आवेदन कर सकता है और ज़िला व तालुका स्तर पर कानूनी सहायता कहाँ मिलती है।"
+    },
+    "sourceUrl": "https://gujarat.nalsa.gov.in/en/introduction/",
+    "sourceLanguage": "en"
+  }
+]

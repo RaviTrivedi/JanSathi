@@ -1,0 +1,297 @@
+.home-section,
+.home-panel,
+.home-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s16);
+  min-width: 0;
+}
+.home-section .section-heading a,
+.text-action,
+.source-info a,
+.home-results a {
+  color: var(--shell-primaryVariant);
+  text-decoration: underline;
+  text-underline-offset: var(--s4);
+}
+.home-grid {
+  display: grid;
+  gap: var(--s12);
+  align-items: stretch;
+}
+.categories-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.home-card,
+.home-panel,
+.home-results {
+  border: 1px solid var(--shell-primaryLight);
+  border-radius: var(--card-radius);
+  background: var(--shell-surface);
+  color: var(--shell-onSurface);
+}
+.home-card {
+  padding: var(--s16);
+  gap: var(--s12);
+}
+.home-card h3 {
+  font-size: var(--h4-mobile);
+  font-weight: 600;
+  line-height: var(--heading-leading);
+}
+.home-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  color: var(--shell-primaryVariant);
+}
+.category-card {
+  justify-content: space-between;
+  min-height: calc(var(--target) * 2);
+}
+.category-card:hover {
+  border-color: var(--shell-primary);
+}
+.category-card h3 {
+  font-size: var(--small-mobile);
+}
+.category-card p,
+.guide-card p,
+.guide-card .home-icon {
+  display: none;
+}
+.home-panel {
+  padding: var(--s20);
+}
+.nearby-panel {
+  background: var(--shell-secondaryLight);
+}
+.home-panel .section-heading p {
+  margin-top: var(--s8);
+}
+.home-search,
+.nearby-entry {
+  width: 100%;
+  max-width: 42rem;
+}
+.home-search label,
+.nearby-entry label {
+  display: block;
+  margin-bottom: var(--s8);
+  font-size: var(--small-mobile);
+  font-weight: 500;
+}
+.entry-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s12);
+}
+.input-with-icon {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+.input-with-icon svg {
+  position: absolute;
+  inset-inline-start: var(--s12);
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.entry-row input,
+.entry-row select {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--target);
+  background: var(--shell-surface);
+  color: var(--shell-onSurface);
+  border: 1px solid var(--shell-primaryVariant);
+  border-radius: var(--control-radius);
+  padding: var(--s8) var(--s12);
+}
+.entry-row input {
+  padding-inline-start: var(--s40);
+}
+.home-button,
+.text-action,
+.source-info a,
+.home-results a {
+  min-width: var(--target);
+  min-height: var(--target);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s8);
+}
+.home-button {
+  justify-content: center;
+  text-align: center;
+  padding: var(--s8) var(--s24);
+  border-radius: var(--control-radius);
+  font-size: var(--button-mobile);
+  font-weight: 600;
+  cursor: pointer;
+}
+.home-button svg,
+.trust-label svg {
+  flex: none;
+}
+.home-button.primary {
+  color: var(--shell-onPrimary);
+  background: var(--shell-primary);
+}
+.home-button.urgent {
+  color: var(--shell-onError);
+  background: var(--shell-error);
+  min-height: var(--emergency);
+}
+.home-button.discovery {
+  background: var(--shell-secondary);
+  color: var(--shell-onSecondary);
+  border: 1px solid var(--shell-onSecondary);
+}
+.home-button.outlined {
+  background: var(--shell-surface);
+  border: 1px solid var(--shell-primaryVariant);
+}
+.home-search [role="status"]:not(:empty) {
+  margin-block: var(--s12);
+}
+.home-results {
+  padding: var(--s12) var(--s16);
+}
+.home-results li + li {
+  border-top: 1px solid var(--shell-primaryLight);
+}
+.helpline-card p,
+.source-info,
+.text-action,
+.trust-label {
+  font-size: var(--small-mobile);
+}
+.helpline-area,
+.trust-label {
+  font-weight: 600;
+  color: var(--shell-primaryVariant);
+}
+.helpline-number {
+  font-size: var(--emergencyNumber-mobile);
+  line-height: var(--heading-leading);
+  align-self: flex-start;
+}
+.helpline-card .home-button,
+.guide-card .text-action {
+  margin-top: auto;
+}
+.source-info a {
+  display: inline-block;
+  align-content: center;
+}
+.source-info {
+  border-top: 1px solid var(--shell-primaryLight);
+}
+.trust-panel {
+  background: var(--shell-background);
+}
+.trust-label {
+  display: flex;
+  align-items: center;
+  gap: var(--s8);
+  margin-bottom: var(--s8);
+}
+.trust-panel .section-heading h2 {
+  font-size: var(--h3-mobile);
+}
+@media (min-width: 600px) {
+  .home-grid {
+    gap: var(--s16);
+  }
+  .categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .contacts-grid,
+  .guides-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .entry-row {
+    flex-direction: row;
+    align-items: stretch;
+  }
+  .entry-row select {
+    flex: 1;
+  }
+  .home-button {
+    flex-shrink: 0;
+  }
+  .category-card p,
+  .guide-card p {
+    display: block;
+  }
+  .guide-card .home-icon {
+    display: inline-flex;
+  }
+  .home-icon {
+    padding: var(--s12);
+    border-radius: var(--control-radius);
+    background: var(--shell-primaryLight);
+  }
+  .category-card {
+    justify-content: flex-start;
+  }
+  .category-card h3 {
+    font-size: var(--h4-mobile);
+  }
+}
+@media (min-width: 960px) {
+  .home-grid,
+  .home-section,
+  .nearby-panel {
+    gap: var(--s24);
+  }
+  .home-section:has(.home-search) {
+    gap: var(--s16);
+  }
+  .categories-grid,
+  .contacts-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .guides-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .home-card {
+    padding: var(--s24);
+  }
+  .home-card h3 {
+    font-size: var(--h4-desktop);
+  }
+  .category-card p {
+    font-size: var(--small-desktop);
+  }
+  .home-panel {
+    padding: var(--s32);
+  }
+  .trust-panel {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .trust-panel > div {
+    max-width: 65ch;
+  }
+  .helpline-number {
+    font-size: var(--emergencyNumber-desktop);
+  }
+  .trust-panel .section-heading h2 {
+    font-size: var(--h3-desktop);
+  }
+}
+.report-info summary {
+  list-style: none;
+}
+.report-info summary::-webkit-details-marker {
+  display: none;
+}
+.report-info p {
+  max-width: 40ch;
+  margin-top: var(--s12);
+}

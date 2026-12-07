@@ -1,13 +1,4 @@
 {
-  "Preview": {
-    "title": "JanSaathi | Theme preview",
-    "heading": "Theme preview",
-    "tagline": "By your side, when you need help.",
-    "palette": "Colour palette",
-    "primary": "Primary actions",
-    "discovery": "Nearby help",
-    "emergency": "Emergency"
-  },
   "Language": {
     "label": "Language"
   },
@@ -31,5 +22,40 @@
     "emergencyText": "For police, fire or medical emergencies anywhere in Gujarat, dial the national emergency number.",
     "call": "Call 112",
     "pending": "This section is not yet available."
+  },
+  "Home": {
+    "title": "Find assistance · JanSaathi",
+    "heading": "Find assistance",
+    "categories": "Assistance categories",
+    "allCategories": "All categories",
+    "contacts": "Important official helplines",
+    "india": "All India",
+    "call": "Call {number}",
+    "callNamed": "Call {name} at {number}",
+    "source": "Official source",
+    "checked": "Last checked",
+    "noContacts": "No reviewed helplines are listed for this area yet.",
+    "nearby": "Nearby assistance",
+    "nearbyText": "Choose a city to explore nearby help. Google Maps listings will be available after you request a search.",
+    "location": "Choose location",
+    "explore": "Explore nearby help",
+    "guides": "Awareness guides",
+    "readGuide": "Read official guide (English)",
+    "independent": "Independent and ad-free",
+    "trust": "Help keep this directory accurate",
+    "trustText": "Each official helpline lists its source and the date we checked it. Use the source link to check a number or its coverage.",
+    "report": "Report incorrect information",
+    "reportInfo": "Non-emergency corrections: JanSaathi’s reporting channel is being set up. For now, open the listing’s official source to find the responsible department’s contact details.",
+    "tagline": "By your side, when you need help."
+  },
+  "Search": {
+    "label": "Search helplines and assistance categories",
+    "hint": "e.g., ambulance, bird rescue or 112",
+    "submit": "Search",
+    "count": "{count, plural, one {# result} other {# results}}",
+    "empty": "No matches. Try a category name or an exact helpline number.",
+    "loading": "Searching the directory…",
+    "error": "Search could not load. Try again or use the helpline cards below.",
+    "dial": "Call {number}"
   }
 }

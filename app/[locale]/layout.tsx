@@ -54,7 +54,7 @@ export async function generateMetadata({
 }: LayoutProps<"/[locale]">): Promise<Metadata> {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
-  const t = await getTranslations({ locale, namespace: "Preview" });
+  const t = await getTranslations({ locale, namespace: "Home" });
   return {
     title: t("title"),
     description: t("tagline"),
@@ -68,13 +68,13 @@ export default async function LocaleLayout({
 }: LayoutProps<"/[locale]">) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
-  const {Language, Shell} = await getMessages({locale});
+  const {Language, Shell, Search} = await getMessages({locale});
   return (
     <html lang={locale} className={fontVariables}>
       <body style={{ ...shellTokens, fontFamily: "inherit", lineHeight: lineHeight[locale] }}>
         <NextIntlClientProvider
           locale={locale}
-          messages={{Language, Shell}}
+          messages={{Language, Shell, Search}}
         >
           <div className="site-shell">
             <Header />
