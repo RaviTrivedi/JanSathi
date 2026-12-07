@@ -1,3 +1,10 @@
+import Header from '@/components/layout/Header';
+import Footer from '@/components/layout/Footer';
+import PageContainer from '@/components/layout/PageContainer';
+import MobileNavigation from '@/components/layout/MobileNavigation';
+import EmergencyBanner from '@/components/layout/EmergencyBanner';
+import shellTokens from '@/components/layout/shellTokens';
+import '@/components/layout/shell.css';
 import type { Metadata } from "next";
 import {
   Inter,
@@ -5,7 +12,7 @@ import {
   Noto_Sans_Devanagari,
 } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import typography from "@/design-system/tokens/typography.json";
 import { routing } from "@/i18n/routing";
@@ -61,15 +68,22 @@ export default async function LocaleLayout({
 }: LayoutProps<"/[locale]">) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
-  const t = await getTranslations({ locale, namespace: "Language" });
+  const {Language, Shell} = await getMessages({locale});
   return (
     <html lang={locale} className={fontVariables}>
-      <body style={{ fontFamily: "inherit", lineHeight: lineHeight[locale] }}>
+      <body style={{ ...shellTokens, fontFamily: "inherit", lineHeight: lineHeight[locale] }}>
         <NextIntlClientProvider
           locale={locale}
-          messages={{ Language: { label: t("label") } }}
+          messages={{Language, Shell}}
         >
-          {children}
+          <div className="site-shell">
+            <Header />
+            <div className="shell-scroll">
+              <PageContainer><EmergencyBanner />{children}</PageContainer>
+              <Footer />
+            </div>
+            <MobileNavigation />
+          </div>
         </NextIntlClientProvider>
       </body>
     </html>

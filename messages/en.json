@@ -10,5 +10,26 @@
   },
   "Language": {
     "label": "Language"
+  },
+  "Shell": {
+    "home": "Home",
+    "helplines": "Helplines",
+    "nearby": "Nearby help",
+    "guides": "Guides",
+    "primaryNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "skip": "Skip to main content",
+    "location": "Location selection coming soon",
+    "gujarat": "All Gujarat",
+    "accessibility": "Accessibility",
+    "verification": "Helpline verification",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "disclaimer": "JanSaathi / જનસાથી is an independent citizen assistance directory for Gujarat. It is not an official government portal or emergency dispatcher.",
+    "breadcrumbs": "Breadcrumbs",
+    "emergencyHeading": "Immediate emergency assistance",
+    "emergencyText": "For police, fire or medical emergencies anywhere in Gujarat, dial the national emergency number.",
+    "call": "Call 112",
+    "pending": "This section is not yet available."
   }
 }
