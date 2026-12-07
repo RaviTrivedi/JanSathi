@@ -1,7 +1,8 @@
+import {locales} from '../shared/locale';
 import {defineRouting} from 'next-intl/routing';
 
 export const routing = defineRouting({
-  locales: ['en', 'gu', 'hi'],
+  locales,
   defaultLocale: 'en',
   localePrefix: 'always',
   localeDetection: true,
@@ -9,4 +10,4 @@ export const routing = defineRouting({
   alternateLinks: true
 });
 
-export type Locale = (typeof routing.locales)[number];
+export type {Locale} from '../shared/locale';

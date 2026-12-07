@@ -1,0 +1,409 @@
+[
+  {
+    "id": "in-gj-c-ahmedabad",
+    "slug": "ahmedabad",
+    "name": {
+      "en": "Ahmedabad",
+      "gu": "અમદાવાદ",
+      "hi": "अहमदाबाद"
+    },
+    "districtId": "in-gj-d-ahmedabad",
+    "sourceUrl": "https://ahmedabad.nic.in/administrative-setup/"
+  },
+  {
+    "id": "in-gj-c-amreli",
+    "slug": "amreli",
+    "name": {
+      "en": "Amreli",
+      "gu": "અમરેલી",
+      "hi": "अमरेली"
+    },
+    "districtId": "in-gj-d-amreli",
+    "sourceUrl": "https://amreli.nic.in/demography/"
+  },
+  {
+    "id": "in-gj-c-anand",
+    "slug": "anand",
+    "name": {
+      "en": "Anand",
+      "gu": "આણંદ",
+      "hi": "आणंद"
+    },
+    "districtId": "in-gj-d-anand",
+    "sourceUrl": "https://anand.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-modasa",
+    "slug": "modasa",
+    "name": {
+      "en": "Modasa",
+      "gu": "મોડાસા",
+      "hi": "मोडासा"
+    },
+    "districtId": "in-gj-d-arvalli",
+    "sourceUrl": "https://arvalli.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-palanpur",
+    "slug": "palanpur",
+    "name": {
+      "en": "Palanpur",
+      "gu": "પાલનપુર",
+      "hi": "पालनपुर"
+    },
+    "districtId": "in-gj-d-banaskantha",
+    "sourceUrl": "https://banaskantha.nic.in/about-district/history/"
+  },
+  {
+    "id": "in-gj-c-bharuch",
+    "slug": "bharuch",
+    "name": {
+      "en": "Bharuch",
+      "gu": "ભરૂચ",
+      "hi": "भरूच"
+    },
+    "districtId": "in-gj-d-bharuch",
+    "sourceUrl": "https://bharuch.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-bhavnagar",
+    "slug": "bhavnagar",
+    "name": {
+      "en": "Bhavnagar",
+      "gu": "ભાવનગર",
+      "hi": "भावनगर"
+    },
+    "districtId": "in-gj-d-bhavnagar",
+    "sourceUrl": "https://bhavnagar.nic.in/dist-at-a-glance/"
+  },
+  {
+    "id": "in-gj-c-botad",
+    "slug": "botad",
+    "name": {
+      "en": "Botad",
+      "gu": "બોટાદ",
+      "hi": "बोटाद"
+    },
+    "districtId": "in-gj-d-botad",
+    "sourceUrl": "https://botad.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-chhota-udepur",
+    "slug": "chhota-udepur",
+    "name": {
+      "en": "Chhota Udepur",
+      "gu": "છોટાઉદેપુર",
+      "hi": "छोटा उदेपुर"
+    },
+    "districtId": "in-gj-d-chhota-udepur",
+    "sourceUrl": "https://chhotaudepur.nic.in/service/birth-death-and-marriage-registration/"
+  },
+  {
+    "id": "in-gj-c-dahod",
+    "slug": "dahod",
+    "name": {
+      "en": "Dahod",
+      "gu": "દાહોદ",
+      "hi": "दाहोद"
+    },
+    "districtId": "in-gj-d-dahod",
+    "sourceUrl": "https://dahod.nic.in/history/"
+  },
+  {
+    "id": "in-gj-c-ahwa",
+    "slug": "ahwa",
+    "name": {
+      "en": "Ahwa",
+      "gu": "આહવા",
+      "hi": "आहवा"
+    },
+    "districtId": "in-gj-d-dang",
+    "sourceUrl": "https://dangs.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-khambhalia",
+    "slug": "khambhalia",
+    "name": {
+      "en": "Khambhalia",
+      "gu": "ખંભાળિયા",
+      "hi": "खंभालिया"
+    },
+    "districtId": "in-gj-d-devbhumi-dwarka",
+    "sourceUrl": "https://devbhumidwarka.nic.in/public-utility-category/municipalities/"
+  },
+  {
+    "id": "in-gj-c-gandhinagar",
+    "slug": "gandhinagar",
+    "name": {
+      "en": "Gandhinagar",
+      "gu": "ગાંધીનગર",
+      "hi": "गांधीनगर"
+    },
+    "districtId": "in-gj-d-gandhinagar",
+    "sourceUrl": "https://gandhinagar.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-veraval",
+    "slug": "veraval",
+    "name": {
+      "en": "Veraval",
+      "gu": "વેરાવળ",
+      "hi": "वेरावल"
+    },
+    "districtId": "in-gj-d-gir-somnath",
+    "sourceUrl": "https://girsomnath.nic.in/"
+  },
+  {
+    "id": "in-gj-c-jamnagar",
+    "slug": "jamnagar",
+    "name": {
+      "en": "Jamnagar",
+      "gu": "જામનગર",
+      "hi": "जामनगर"
+    },
+    "districtId": "in-gj-d-jamnagar",
+    "sourceUrl": "https://jamnagar.nic.in/district-at-a-glance/"
+  },
+  {
+    "id": "in-gj-c-junagadh",
+    "slug": "junagadh",
+    "name": {
+      "en": "Junagadh",
+      "gu": "જૂનાગઢ",
+      "hi": "जूनागढ़"
+    },
+    "districtId": "in-gj-d-junagadh",
+    "sourceUrl": "https://junagadh.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-bhuj",
+    "slug": "bhuj",
+    "name": {
+      "en": "Bhuj",
+      "gu": "ભુજ",
+      "hi": "भुज"
+    },
+    "districtId": "in-gj-d-kachchh",
+    "sourceUrl": "https://kachchh.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-nadiad",
+    "slug": "nadiad",
+    "name": {
+      "en": "Nadiad",
+      "gu": "નડિયાદ",
+      "hi": "नडियाद"
+    },
+    "districtId": "in-gj-d-kheda",
+    "sourceUrl": "https://kheda.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-mahesana",
+    "slug": "mahesana",
+    "name": {
+      "en": "Mahesana",
+      "gu": "મહેસાણા",
+      "hi": "महेसाणा"
+    },
+    "districtId": "in-gj-d-mahesana",
+    "sourceUrl": "https://mahesana.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-lunawada",
+    "slug": "lunawada",
+    "name": {
+      "en": "Lunawada",
+      "gu": "લુણાવાડા",
+      "hi": "लूणावाड़ा"
+    },
+    "districtId": "in-gj-d-mahisagar",
+    "sourceUrl": "https://mahisagar.nic.in/history/"
+  },
+  {
+    "id": "in-gj-c-morbi",
+    "slug": "morbi",
+    "name": {
+      "en": "Morbi",
+      "gu": "મોરબી",
+      "hi": "मोरबी"
+    },
+    "districtId": "in-gj-d-morbi",
+    "sourceUrl": "https://morbi.nic.in/"
+  },
+  {
+    "id": "in-gj-c-rajpipla",
+    "slug": "rajpipla",
+    "name": {
+      "en": "Rajpipla",
+      "gu": "રાજપીપળા",
+      "hi": "राजपीपला"
+    },
+    "districtId": "in-gj-d-narmada",
+    "sourceUrl": "https://narmada.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-navsari",
+    "slug": "navsari",
+    "name": {
+      "en": "Navsari",
+      "gu": "નવસારી",
+      "hi": "नवसारी"
+    },
+    "districtId": "in-gj-d-navsari",
+    "sourceUrl": "https://navsari.nic.in/whos-who/"
+  },
+  {
+    "id": "in-gj-c-godhra",
+    "slug": "godhra",
+    "name": {
+      "en": "Godhra",
+      "gu": "ગોધરા",
+      "hi": "गोधरा"
+    },
+    "districtId": "in-gj-d-panchmahal",
+    "sourceUrl": "https://panchmahals.nic.in/about-district/whos-who/"
+  },
+  {
+    "id": "in-gj-c-patan",
+    "slug": "patan",
+    "name": {
+      "en": "Patan",
+      "gu": "પાટણ",
+      "hi": "पाटण"
+    },
+    "districtId": "in-gj-d-patan",
+    "sourceUrl": "https://patan.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-porbandar",
+    "slug": "porbandar",
+    "name": {
+      "en": "Porbandar",
+      "gu": "પોરબંદર",
+      "hi": "पोरबंदर"
+    },
+    "districtId": "in-gj-d-porbandar",
+    "sourceUrl": "https://porbandar.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-rajkot",
+    "slug": "rajkot",
+    "name": {
+      "en": "Rajkot",
+      "gu": "રાજકોટ",
+      "hi": "राजकोट"
+    },
+    "districtId": "in-gj-d-rajkot",
+    "sourceUrl": "https://rajkot.nic.in/economy/"
+  },
+  {
+    "id": "in-gj-c-himatnagar",
+    "slug": "himatnagar",
+    "name": {
+      "en": "Himatnagar",
+      "gu": "હિંમતનગર",
+      "hi": "हिम्मतनगर"
+    },
+    "districtId": "in-gj-d-sabarkantha",
+    "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s35679fb79d04e9ed91e292858c54df4e8/uploads/2025/07/202507181046623586.pdf#page=97"
+  },
+  {
+    "id": "in-gj-c-surat",
+    "slug": "surat",
+    "name": {
+      "en": "Surat",
+      "gu": "સુરત",
+      "hi": "सूरत"
+    },
+    "districtId": "in-gj-d-surat",
+    "sourceUrl": "https://surat.nic.in/district-at-a-glance/"
+  },
+  {
+    "id": "in-gj-c-surendranagar",
+    "slug": "surendranagar",
+    "name": {
+      "en": "Surendranagar",
+      "gu": "સુરેન્દ્રનગર",
+      "hi": "सुरेंद्रनगर"
+    },
+    "districtId": "in-gj-d-surendranagar",
+    "sourceUrl": "https://surendranagar.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-vyara",
+    "slug": "vyara",
+    "name": {
+      "en": "Vyara",
+      "gu": "વ્યારા",
+      "hi": "व्यारा"
+    },
+    "districtId": "in-gj-d-tapi",
+    "sourceUrl": "https://tapi.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-vadodara",
+    "slug": "vadodara",
+    "name": {
+      "en": "Vadodara",
+      "gu": "વડોદરા",
+      "hi": "वडोदरा"
+    },
+    "districtId": "in-gj-d-vadodara",
+    "sourceUrl": "https://vadodara.nic.in/demography/"
+  },
+  {
+    "id": "in-gj-c-valsad",
+    "slug": "valsad",
+    "name": {
+      "en": "Valsad",
+      "gu": "વલસાડ",
+      "hi": "वलसाड"
+    },
+    "districtId": "in-gj-d-valsad",
+    "sourceUrl": "https://valsad.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-tharad",
+    "slug": "tharad",
+    "name": {
+      "en": "Tharad",
+      "gu": "થરાદ",
+      "hi": "थराद"
+    },
+    "districtId": "in-gj-d-vav-tharad",
+    "sourceUrl": "https://vavtharad.nic.in/about-district/"
+  },
+  {
+    "id": "in-gj-c-gondal",
+    "slug": "gondal",
+    "name": {
+      "en": "Gondal",
+      "gu": "ગોંડલ",
+      "hi": "गोंडल"
+    },
+    "districtId": "in-gj-d-rajkot",
+    "sourceUrl": "https://rajkot.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-kalol",
+    "slug": "kalol",
+    "name": {
+      "en": "Kalol",
+      "gu": "કલોલ",
+      "hi": "कलोल"
+    },
+    "districtId": "in-gj-d-gandhinagar",
+    "sourceUrl": "https://gandhinagar.nic.in/public-utility-category/municipality/"
+  },
+  {
+    "id": "in-gj-c-sanand",
+    "slug": "sanand",
+    "name": {
+      "en": "Sanand",
+      "gu": "સાણંદ",
+      "hi": "साणंद"
+    },
+    "districtId": "in-gj-d-ahmedabad",
+    "sourceUrl": "https://ahmedabad.nic.in/gu/%E0%AA%97%E0%AA%BE%E0%AA%AE-%E0%AA%85%E0%AA%A8%E0%AB%87-%E0%AA%AA%E0%AA%82%E0%AA%9A%E0%AA%BE%E0%AA%AF%E0%AA%A4%E0%AB%8B/"
+  }
+]

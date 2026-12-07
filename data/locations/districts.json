@@ -1,0 +1,376 @@
+[
+  {
+    "id": "in-gj-d-ahmedabad",
+    "slug": "ahmedabad",
+    "name": {
+      "en": "Ahmedabad",
+      "gu": "અમદાવાદ",
+      "hi": "अहमदाबाद"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-amreli",
+    "slug": "amreli",
+    "name": {
+      "en": "Amreli",
+      "gu": "અમરેલી",
+      "hi": "अमरेली"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-anand",
+    "slug": "anand",
+    "name": {
+      "en": "Anand",
+      "gu": "આણંદ",
+      "hi": "आणंद"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-arvalli",
+    "slug": "arvalli",
+    "name": {
+      "en": "Arvalli",
+      "gu": "અરવલ્લી",
+      "hi": "अरवल्ली"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-banaskantha",
+    "slug": "banaskantha",
+    "name": {
+      "en": "Banaskantha",
+      "gu": "બનાસકાંઠા",
+      "hi": "बनासकांठा"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-bharuch",
+    "slug": "bharuch",
+    "name": {
+      "en": "Bharuch",
+      "gu": "ભરૂચ",
+      "hi": "भरूच"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-bhavnagar",
+    "slug": "bhavnagar",
+    "name": {
+      "en": "Bhavnagar",
+      "gu": "ભાવનગર",
+      "hi": "भावनगर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-botad",
+    "slug": "botad",
+    "name": {
+      "en": "Botad",
+      "gu": "બોટાદ",
+      "hi": "बोटाद"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-chhota-udepur",
+    "slug": "chhota-udepur",
+    "name": {
+      "en": "Chhota Udepur",
+      "gu": "છોટાઉદેપુર",
+      "hi": "छोटा उदेपुर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-dahod",
+    "slug": "dahod",
+    "name": {
+      "en": "Dahod",
+      "gu": "દાહોદ",
+      "hi": "दाहोद"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-dang",
+    "slug": "dang",
+    "name": {
+      "en": "Dang",
+      "gu": "ડાંગ",
+      "hi": "डांग"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-devbhumi-dwarka",
+    "slug": "devbhumi-dwarka",
+    "name": {
+      "en": "Devbhumi Dwarka",
+      "gu": "દેવભૂમિ દ્વારકા",
+      "hi": "देवभूमि द्वारका"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-gandhinagar",
+    "slug": "gandhinagar",
+    "name": {
+      "en": "Gandhinagar",
+      "gu": "ગાંધીનગર",
+      "hi": "गांधीनगर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-gir-somnath",
+    "slug": "gir-somnath",
+    "name": {
+      "en": "Gir Somnath",
+      "gu": "ગીર સોમનાથ",
+      "hi": "गिर सोमनाथ"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-jamnagar",
+    "slug": "jamnagar",
+    "name": {
+      "en": "Jamnagar",
+      "gu": "જામનગર",
+      "hi": "जामनगर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-junagadh",
+    "slug": "junagadh",
+    "name": {
+      "en": "Junagadh",
+      "gu": "જૂનાગઢ",
+      "hi": "जूनागढ़"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-kachchh",
+    "slug": "kachchh",
+    "name": {
+      "en": "Kachchh",
+      "gu": "કચ્છ",
+      "hi": "कच्छ"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-kheda",
+    "slug": "kheda",
+    "name": {
+      "en": "Kheda",
+      "gu": "ખેડા",
+      "hi": "खेड़ा"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-mahesana",
+    "slug": "mahesana",
+    "name": {
+      "en": "Mahesana",
+      "gu": "મહેસાણા",
+      "hi": "महेसाणा"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-mahisagar",
+    "slug": "mahisagar",
+    "name": {
+      "en": "Mahisagar",
+      "gu": "મહીસાગર",
+      "hi": "महीसागर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-morbi",
+    "slug": "morbi",
+    "name": {
+      "en": "Morbi",
+      "gu": "મોરબી",
+      "hi": "मोरबी"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-narmada",
+    "slug": "narmada",
+    "name": {
+      "en": "Narmada",
+      "gu": "નર્મદા",
+      "hi": "नर्मदा"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-navsari",
+    "slug": "navsari",
+    "name": {
+      "en": "Navsari",
+      "gu": "નવસારી",
+      "hi": "नवसारी"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-panchmahal",
+    "slug": "panchmahal",
+    "name": {
+      "en": "Panchmahal",
+      "gu": "પંચમહાલ",
+      "hi": "पंचमहल"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-patan",
+    "slug": "patan",
+    "name": {
+      "en": "Patan",
+      "gu": "પાટણ",
+      "hi": "पाटण"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-porbandar",
+    "slug": "porbandar",
+    "name": {
+      "en": "Porbandar",
+      "gu": "પોરબંદર",
+      "hi": "पोरबंदर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-rajkot",
+    "slug": "rajkot",
+    "name": {
+      "en": "Rajkot",
+      "gu": "રાજકોટ",
+      "hi": "राजकोट"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-sabarkantha",
+    "slug": "sabarkantha",
+    "name": {
+      "en": "Sabarkantha",
+      "gu": "સાબરકાંઠા",
+      "hi": "साबरकांठा"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-surat",
+    "slug": "surat",
+    "name": {
+      "en": "Surat",
+      "gu": "સુરત",
+      "hi": "सूरत"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-surendranagar",
+    "slug": "surendranagar",
+    "name": {
+      "en": "Surendranagar",
+      "gu": "સુરેન્દ્રનગર",
+      "hi": "सुरेंद्रनगर"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-tapi",
+    "slug": "tapi",
+    "name": {
+      "en": "Tapi",
+      "gu": "તાપી",
+      "hi": "तापी"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-vadodara",
+    "slug": "vadodara",
+    "name": {
+      "en": "Vadodara",
+      "gu": "વડોદરા",
+      "hi": "वडोदरा"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-valsad",
+    "slug": "valsad",
+    "name": {
+      "en": "Valsad",
+      "gu": "વલસાડ",
+      "hi": "वलसाड"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  },
+  {
+    "id": "in-gj-d-vav-tharad",
+    "slug": "vav-tharad",
+    "name": {
+      "en": "Vav-Tharad",
+      "gu": "વાવ-થરાદ",
+      "hi": "वाव-थराद"
+    },
+    "stateId": "in-gj",
+    "sourceUrl": "https://vavtharad.nic.in/about-district/"
+  }
+]

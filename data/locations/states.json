@@ -1,0 +1,13 @@
+[
+  {
+    "id": "in-gj",
+    "slug": "gujarat",
+    "name": {
+      "en": "Gujarat",
+      "gu": "ગુજરાત",
+      "hi": "गुजरात"
+    },
+    "countryCode": "IN",
+    "sourceUrl": "https://gujarat.s3waas.gov.in/"
+  }
+]

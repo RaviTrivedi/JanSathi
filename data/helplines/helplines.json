@@ -1,0 +1,335 @@
+[
+  {
+    "id": "help-erss",
+    "slug": "erss",
+    "name": {
+      "en": "National Emergency Helpline",
+      "gu": "રાષ્ટ્રીય ઇમરજન્સી હેલ્પલાઇન",
+      "hi": "राष्ट्रीय आपातकालीन हेल्पलाइन"
+    },
+    "purpose": {
+      "en": "Request urgent police, fire or medical assistance.",
+      "gu": "પોલીસ, અગ્નિશામક દળ કે તબીબી ટીમની તાત્કાલિક મદદ માગો.",
+      "hi": "पुलिस, दमकल या चिकित्सा दल की तत्काल सहायता माँगें।"
+    },
+    "categoryIds": [
+      "cat-police",
+      "cat-medical",
+      "cat-fire"
+    ],
+    "dialNumber": "112",
+    "displayNumber": "112",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Ministry of Home Affairs",
+        "url": "https://www.mha.gov.in/emergency-response-support-system-erss"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The ERSS overview identifies the nationwide number and participating emergency services."
+    }
+  },
+  {
+    "id": "help-abhayam",
+    "slug": "abhayam",
+    "name": {
+      "en": "Abhayam Women Helpline",
+      "gu": "અભયમ મહિલા હેલ્પલાઇન",
+      "hi": "अभयम महिला हेल्पलाइन"
+    },
+    "purpose": {
+      "en": "Seek guidance and support for a woman facing distress in Gujarat.",
+      "gu": "ગુજરાતમાં મુશ્કેલીમાં મુકાયેલી મહિલા માટે માર્ગદર્શન અને સહાય મેળવો.",
+      "hi": "गुजरात में संकट का सामना कर रही महिला के लिए मार्गदर्शन और सहायता लें।"
+    },
+    "categoryIds": [
+      "cat-womens-safety"
+    ],
+    "dialNumber": "181",
+    "displayNumber": "181",
+    "coverage": {
+      "scope": "state",
+      "stateId": "in-gj"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Gujarat Women and Child Development Department",
+        "url": "https://wcd.gujarat.gov.in/initiativedetails?id=280"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The Abhayam scheme page identifies 181 and eligibility within Gujarat, including visitors."
+    }
+  },
+  {
+    "id": "help-child-helpline",
+    "slug": "child-helpline",
+    "name": {
+      "en": "Child Helpline",
+      "gu": "બાળ હેલ્પલાઇન",
+      "hi": "बाल हेल्पलाइन"
+    },
+    "purpose": {
+      "en": "Request support for a child in crisis.",
+      "gu": "સંકટમાં મુકાયેલા બાળક માટે સહાય માગો.",
+      "hi": "संकट में फँसे बच्चे के लिए सहायता माँगें।"
+    },
+    "categoryIds": [
+      "cat-child-protection"
+    ],
+    "dialNumber": "1098",
+    "displayNumber": "1098",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Savitribai Phule National Institute of Women and Child Development",
+        "url": "https://www.spniwcd.wcd.gov.in/child-helpline"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "Mission Vatsalya identifies 1098 and implementation in all states and union territories."
+    }
+  },
+  {
+    "id": "help-tele-manas",
+    "slug": "tele-manas",
+    "name": {
+      "en": "Tele-MANAS",
+      "gu": "ટેલિ-માનસ",
+      "hi": "टेली-मानस"
+    },
+    "purpose": {
+      "en": "Contact the national telephone mental health service.",
+      "gu": "રાષ્ટ્રીય ટેલિફોન માનસિક આરોગ્ય સેવાનો સંપર્ક કરો.",
+      "hi": "राष्ट्रीय टेलीफोन मानसिक स्वास्थ्य सेवा से संपर्क करें।"
+    },
+    "categoryIds": [
+      "cat-mental-health"
+    ],
+    "dialNumber": "14416",
+    "displayNumber": "14416",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Ministry of Health and Family Welfare",
+        "url": "https://telemanas.mohfw.gov.in/"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The national Tele-MANAS service lists the short code 14416."
+    }
+  },
+  {
+    "id": "help-karuna-anand",
+    "slug": "karuna-anand",
+    "name": {
+      "en": "Karuna Animal Ambulance",
+      "gu": "કરુણા પશુ એમ્બ્યુલન્સ",
+      "hi": "करुणा पशु एम्बुलेंस"
+    },
+    "purpose": {
+      "en": "Report an injured stray animal or bird in Anand district.",
+      "gu": "આણંદ જિલ્લામાં ઘાયલ રખડતા પશુ કે પક્ષીની જાણ કરો.",
+      "hi": "आणंद ज़िले में घायल बेसहारा पशु या पक्षी की सूचना दें।"
+    },
+    "categoryIds": [
+      "cat-bird-rescue",
+      "cat-animal-rescue"
+    ],
+    "dialNumber": "1962",
+    "displayNumber": "1962",
+    "coverage": {
+      "scope": "district",
+      "districtId": "in-gj-d-anand"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Anand District Administration",
+        "url": "https://anand.nic.in/welcome-to-karuna-animal-ambulance-1962/"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The district announcement identifies 1962 and includes Anand and injured ownerless animals and birds. Only Anand is included in this reviewed coverage."
+    }
+  },
+  {
+    "id": "help-financial-cyber-fraud",
+    "slug": "financial-cyber-fraud",
+    "name": {
+      "en": "Financial cyber fraud helpline",
+      "gu": "નાણાકીય સાયબર છેતરપિંડી હેલ્પલાઇન",
+      "hi": "वित्तीय साइबर धोखाधड़ी हेल्पलाइन"
+    },
+    "purpose": {
+      "en": "Report financial cyber fraud and get help lodging an online complaint.",
+      "gu": "નાણાકીય સાયબર છેતરપિંડીની જાણ કરો અને ઑનલાઇન ફરિયાદ માટે મદદ મેળવો.",
+      "hi": "वित्तीय साइबर धोखाधड़ी की सूचना दें और ऑनलाइन शिकायत दर्ज करने में मदद लें।"
+    },
+    "categoryIds": [
+      "cat-cybercrime"
+    ],
+    "dialNumber": "1930",
+    "displayNumber": "1930",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Ministry of Home Affairs via Press Information Bureau",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290377&lang=1&reg=6"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The CFCFRMS statement names 1930 for assistance with reporting online complaints nationally."
+    }
+  },
+  {
+    "id": "help-elderline",
+    "slug": "elderline",
+    "name": {
+      "en": "Elderline",
+      "gu": "એલ્ડરલાઇન",
+      "hi": "एल्डरलाइन"
+    },
+    "purpose": {
+      "en": "Contact the national helpline for senior citizens.",
+      "gu": "વરિષ્ઠ નાગરિકો માટેની રાષ્ટ્રીય હેલ્પલાઇનનો સંપર્ક કરો.",
+      "hi": "वरिष्ठ नागरिकों की राष्ट्रीय हेल्पलाइन से संपर्क करें।"
+    },
+    "categoryIds": [
+      "cat-senior-citizens"
+    ],
+    "dialNumber": "14567",
+    "displayNumber": "14567",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Ministry of Social Justice and Empowerment",
+        "url": "https://socialjustice.gov.in/writereaddata/UploadFile/77641712051397.pdf#page=1"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The senior citizens welfare division identifies Elderline and 14567 under its national scheme."
+    }
+  },
+  {
+    "id": "help-gujarat-relief",
+    "slug": "gujarat-relief",
+    "name": {
+      "en": "Gujarat relief commissioner",
+      "gu": "ગુજરાત રાહત કમિશનર",
+      "hi": "गुजरात राहत आयुक्त"
+    },
+    "purpose": {
+      "en": "Contact the state relief office during a natural disaster.",
+      "gu": "કુદરતી આપત્તિ વખતે રાજ્યની રાહત કચેરીનો સંપર્ક કરો.",
+      "hi": "प्राकृतिक आपदा के समय राज्य राहत कार्यालय से संपर्क करें।"
+    },
+    "categoryIds": [
+      "cat-disaster-assistance"
+    ],
+    "dialNumber": "1070",
+    "displayNumber": "1070",
+    "coverage": {
+      "scope": "state",
+      "stateId": "in-gj"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "Gujarat Revenue Department",
+        "url": "https://revenuedepartment.gujarat.gov.in/contact"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The Emergencies listing gives 1070 for the Commissioner of Rescue and Relief."
+    }
+  },
+  {
+    "id": "help-road-accident",
+    "slug": "road-accident",
+    "name": {
+      "en": "Road accident helpline",
+      "gu": "માર્ગ અકસ્માત હેલ્પલાઇન",
+      "hi": "सड़क दुर्घटना हेल्पलाइन"
+    },
+    "purpose": {
+      "en": "Report a road accident.",
+      "gu": "માર્ગ અકસ્માતની જાણ કરો.",
+      "hi": "सड़क दुर्घटना की सूचना दें।"
+    },
+    "categoryIds": [
+      "cat-roadside-assistance"
+    ],
+    "dialNumber": "1073",
+    "displayNumber": "1073",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "National Portal of India",
+        "url": "https://www.india.gov.in/directory/helpline"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The national emergency directory lists 1073 for road accidents."
+    }
+  },
+  {
+    "id": "help-lpg-leak",
+    "slug": "lpg-leak",
+    "name": {
+      "en": "LPG leak helpline",
+      "gu": "એલપીજી ગેસ લીક હેલ્પલાઇન",
+      "hi": "एलपीजी रिसाव हेल्पलाइन"
+    },
+    "purpose": {
+      "en": "Report a cooking gas leak involving LPG.",
+      "gu": "રસોઈ માટેના એલપીજી ગેસના લીકેજની જાણ કરો.",
+      "hi": "रसोई में एलपीजी गैस के रिसाव की सूचना दें।"
+    },
+    "categoryIds": [
+      "cat-public-utilities"
+    ],
+    "dialNumber": "1906",
+    "displayNumber": "1906",
+    "coverage": {
+      "scope": "national",
+      "countryCode": "IN"
+    },
+    "status": "published",
+    "verification": {
+      "source": {
+        "publisher": "National Portal of India",
+        "url": "https://www.india.gov.in/directory/helpline"
+      },
+      "verifiedOn": "2026-12-07",
+      "method": "official-source-review",
+      "evidence": "The national emergency directory identifies 1906 specifically for LPG leaks."
+    }
+  }
+]

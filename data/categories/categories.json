@@ -1,0 +1,250 @@
+[
+  {
+    "id": "cat-police",
+    "slug": "police",
+    "name": {
+      "en": "Police",
+      "gu": "પોલીસ",
+      "hi": "पुलिस"
+    },
+    "description": {
+      "en": "Find help with an immediate threat or a police matter.",
+      "gu": "તાત્કાલિક જોખમ કે પોલીસની બાબતમાં મદદ શોધો.",
+      "hi": "तत्काल खतरे या पुलिस से जुड़े मामले में मदद खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-medical",
+    "slug": "medical",
+    "name": {
+      "en": "Medical",
+      "gu": "તબીબી સહાય",
+      "hi": "चिकित्सा सहायता"
+    },
+    "description": {
+      "en": "Find emergency medical help and nearby hospitals.",
+      "gu": "તાત્કાલિક તબીબી મદદ અને નજીકની હોસ્પિટલો શોધો.",
+      "hi": "आपातकालीन चिकित्सा सहायता और नज़दीकी अस्पताल खोजें।"
+    },
+    "mode": "hybrid",
+    "nearbyQuery": "hospital emergency department"
+  },
+  {
+    "id": "cat-fire",
+    "slug": "fire",
+    "name": {
+      "en": "Fire",
+      "gu": "અગ્નિશામક સેવા",
+      "hi": "अग्निशमन सेवा"
+    },
+    "description": {
+      "en": "Find emergency help for a fire.",
+      "gu": "આગ લાગે ત્યારે તાત્કાલિક મદદ શોધો.",
+      "hi": "आग लगने पर आपात सहायता खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-womens-safety",
+    "slug": "womens-safety",
+    "name": {
+      "en": "Women's safety",
+      "gu": "મહિલા સુરક્ષા",
+      "hi": "महिला सुरक्षा"
+    },
+    "description": {
+      "en": "Find support for women facing violence or distress.",
+      "gu": "હિંસા કે મુશ્કેલીનો સામનો કરતી મહિલાઓ માટે સહાય શોધો.",
+      "hi": "हिंसा या संकट का सामना कर रही महिलाओं के लिए सहायता खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-child-protection",
+    "slug": "child-protection",
+    "name": {
+      "en": "Child protection",
+      "gu": "બાળ સુરક્ષા",
+      "hi": "बाल संरक्षण"
+    },
+    "description": {
+      "en": "Find help for a child in distress.",
+      "gu": "મુશ્કેલીમાં મુકાયેલા બાળક માટે મદદ શોધો.",
+      "hi": "संकट में फँसे बच्चे के लिए सहायता खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-mental-health",
+    "slug": "mental-health",
+    "name": {
+      "en": "Mental health",
+      "gu": "માનસિક આરોગ્ય",
+      "hi": "मानसिक स्वास्थ्य"
+    },
+    "description": {
+      "en": "Find mental health support and counselling.",
+      "gu": "માનસિક આરોગ્ય માટે સહાય અને પરામર્શ શોધો.",
+      "hi": "मानसिक स्वास्थ्य सहायता और परामर्श खोजें।"
+    },
+    "mode": "hybrid",
+    "nearbyQuery": "mental health counselling centre"
+  },
+  {
+    "id": "cat-bird-rescue",
+    "slug": "bird-rescue",
+    "name": {
+      "en": "Bird rescue",
+      "gu": "પક્ષી બચાવ",
+      "hi": "पक्षी बचाव"
+    },
+    "description": {
+      "en": "Find assistance for injured or trapped birds.",
+      "gu": "ઘાયલ કે ફસાયેલા પક્ષીઓ માટે મદદ શોધો.",
+      "hi": "घायल या फँसे पक्षियों के लिए सहायता खोजें।"
+    },
+    "mode": "hybrid",
+    "nearbyQuery": "injured bird rescue centre"
+  },
+  {
+    "id": "cat-animal-rescue",
+    "slug": "animal-rescue",
+    "name": {
+      "en": "Animal rescue",
+      "gu": "પ્રાણી બચાવ",
+      "hi": "पशु बचाव"
+    },
+    "description": {
+      "en": "Find rescue assistance for injured stray animals.",
+      "gu": "ઘાયલ રખડતાં પ્રાણીઓ માટે બચાવ સહાય શોધો.",
+      "hi": "घायल बेसहारा पशुओं के लिए बचाव सहायता खोजें।"
+    },
+    "mode": "hybrid",
+    "nearbyQuery": "stray animal rescue organisation"
+  },
+  {
+    "id": "cat-cybercrime",
+    "slug": "cybercrime",
+    "name": {
+      "en": "Cybercrime",
+      "gu": "સાયબર અપરાધ",
+      "hi": "साइबर अपराध"
+    },
+    "description": {
+      "en": "Find contacts for reporting online fraud.",
+      "gu": "ઑનલાઇન છેતરપિંડીની જાણ કરવા માટે સંપર્ક શોધો.",
+      "hi": "ऑनलाइन धोखाधड़ी की सूचना देने के लिए संपर्क खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-senior-citizens",
+    "slug": "senior-citizens",
+    "name": {
+      "en": "Senior citizens",
+      "gu": "વરિષ્ઠ નાગરિકો",
+      "hi": "वरिष्ठ नागरिक"
+    },
+    "description": {
+      "en": "Find assistance for older people.",
+      "gu": "વડીલો માટે સહાય શોધો.",
+      "hi": "बुज़ुर्गों के लिए सहायता खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-disaster-assistance",
+    "slug": "disaster-assistance",
+    "name": {
+      "en": "Disaster assistance",
+      "gu": "આપત્તિ સહાય",
+      "hi": "आपदा सहायता"
+    },
+    "description": {
+      "en": "Find relief contacts during natural disasters.",
+      "gu": "કુદરતી આપત્તિ વખતે રાહત માટે સંપર્ક શોધો.",
+      "hi": "प्राकृतिक आपदाओं के दौरान राहत के लिए संपर्क खोजें।"
+    },
+    "mode": "static"
+  },
+  {
+    "id": "cat-roadside-assistance",
+    "slug": "roadside-assistance",
+    "name": {
+      "en": "Roadside assistance",
+      "gu": "માર્ગ સહાય",
+      "hi": "सड़क सहायता"
+    },
+    "description": {
+      "en": "Find help with road accidents and vehicle breakdowns.",
+      "gu": "માર્ગ અકસ્માત અને વાહન ખોટકાય ત્યારે મદદ શોધો.",
+      "hi": "सड़क दुर्घटना या वाहन खराब होने पर मदद खोजें।"
+    },
+    "mode": "hybrid",
+    "nearbyQuery": "vehicle breakdown towing service"
+  },
+  {
+    "id": "cat-wildlife-rescue",
+    "slug": "wildlife-rescue",
+    "name": {
+      "en": "Wildlife rescue",
+      "gu": "વન્યજીવ બચાવ",
+      "hi": "वन्यजीव बचाव"
+    },
+    "description": {
+      "en": "Find local organisations that work with wild animals.",
+      "gu": "વન્ય પ્રાણીઓ માટે કાર્ય કરતી સ્થાનિક સંસ્થાઓ શોધો.",
+      "hi": "वन्यजीवों के लिए काम करने वाली स्थानीय संस्थाएँ खोजें।"
+    },
+    "mode": "dynamic",
+    "nearbyQuery": "wildlife rescue and rehabilitation centre"
+  },
+  {
+    "id": "cat-veterinary-care",
+    "slug": "veterinary-care",
+    "name": {
+      "en": "Veterinary care",
+      "gu": "પશુચિકિત્સા",
+      "hi": "पशु चिकित्सा"
+    },
+    "description": {
+      "en": "Find veterinary clinics and treatment for animals.",
+      "gu": "પશુઓ માટે દવાખાનાં અને સારવાર શોધો.",
+      "hi": "पशुओं के लिए चिकित्सालय और उपचार खोजें।"
+    },
+    "mode": "dynamic",
+    "nearbyQuery": "veterinary clinic"
+  },
+  {
+    "id": "cat-blood-banks",
+    "slug": "blood-banks",
+    "name": {
+      "en": "Blood banks",
+      "gu": "રક્ત બેન્કો",
+      "hi": "रक्त बैंक"
+    },
+    "description": {
+      "en": "Find local blood centres.",
+      "gu": "નજીકનાં રક્ત કેન્દ્રો શોધો.",
+      "hi": "नज़दीकी रक्त केंद्र खोजें।"
+    },
+    "mode": "dynamic",
+    "nearbyQuery": "blood bank"
+  },
+  {
+    "id": "cat-public-utilities",
+    "slug": "public-utilities",
+    "name": {
+      "en": "Public utilities",
+      "gu": "જાહેર સેવાઓ",
+      "hi": "जन सेवाएँ"
+    },
+    "description": {
+      "en": "Find contacts for essential utility problems.",
+      "gu": "આવશ્યક જાહેર સેવાઓની સમસ્યાઓ માટે સંપર્ક શોધો.",
+      "hi": "ज़रूरी जन सेवाओं की समस्याओं के लिए संपर्क खोजें।"
+    },
+    "mode": "static"
+  }
+]

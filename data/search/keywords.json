@@ -1,0 +1,354 @@
+[
+  {
+    "id": "kw-police",
+    "target": {
+      "kind": "category",
+      "id": "cat-police"
+    },
+    "aliases": {
+      "en": [
+        "police assistance"
+      ],
+      "gu": [
+        "પોલીસ મદદ"
+      ],
+      "hi": [
+        "पुलिस सहायता"
+      ],
+      "romanized": [
+        "polis madad",
+        "pulis madad"
+      ]
+    }
+  },
+  {
+    "id": "kw-medical",
+    "target": {
+      "kind": "category",
+      "id": "cat-medical"
+    },
+    "aliases": {
+      "en": [
+        "ambulance"
+      ],
+      "gu": [
+        "એમ્બ્યુલન્સ"
+      ],
+      "hi": [
+        "एम्बुलेंस"
+      ],
+      "romanized": [
+        "davaakhanu",
+        "aspataal"
+      ]
+    }
+  },
+  {
+    "id": "kw-fire",
+    "target": {
+      "kind": "category",
+      "id": "cat-fire"
+    },
+    "aliases": {
+      "en": [
+        "fire brigade"
+      ],
+      "gu": [
+        "આગ"
+      ],
+      "hi": [
+        "आग"
+      ],
+      "romanized": [
+        "aag madad",
+        "aag bujhao"
+      ]
+    }
+  },
+  {
+    "id": "kw-womens-safety",
+    "target": {
+      "kind": "category",
+      "id": "cat-womens-safety"
+    },
+    "aliases": {
+      "en": [
+        "women helpline"
+      ],
+      "gu": [
+        "મહિલા સહાય"
+      ],
+      "hi": [
+        "महिला मदद"
+      ],
+      "romanized": [
+        "mahila sahay",
+        "mahila madad"
+      ]
+    }
+  },
+  {
+    "id": "kw-child-protection",
+    "target": {
+      "kind": "category",
+      "id": "cat-child-protection"
+    },
+    "aliases": {
+      "en": [
+        "childline"
+      ],
+      "gu": [
+        "બાળકની મદદ"
+      ],
+      "hi": [
+        "बच्चे की मदद"
+      ],
+      "romanized": [
+        "bal suraksha",
+        "bachche ki madad"
+      ]
+    }
+  },
+  {
+    "id": "kw-mental-health",
+    "target": {
+      "kind": "category",
+      "id": "cat-mental-health"
+    },
+    "aliases": {
+      "en": [
+        "counselling"
+      ],
+      "gu": [
+        "મનોપરામર્શ"
+      ],
+      "hi": [
+        "परामर्श"
+      ],
+      "romanized": [
+        "mansik arogya",
+        "mansik swasthya"
+      ]
+    }
+  },
+  {
+    "id": "kw-bird-rescue",
+    "target": {
+      "kind": "category",
+      "id": "cat-bird-rescue"
+    },
+    "aliases": {
+      "en": [
+        "injured bird"
+      ],
+      "gu": [
+        "ઘાયલ પક્ષી"
+      ],
+      "hi": [
+        "घायल पक्षी"
+      ],
+      "romanized": [
+        "pakshi bachav",
+        "ghayal pakshi"
+      ]
+    }
+  },
+  {
+    "id": "kw-animal-rescue",
+    "target": {
+      "kind": "category",
+      "id": "cat-animal-rescue"
+    },
+    "aliases": {
+      "en": [
+        "stray animal rescue"
+      ],
+      "gu": [
+        "પશુ બચાવ"
+      ],
+      "hi": [
+        "जानवर बचाव"
+      ],
+      "romanized": [
+        "pashu bachav",
+        "janwar bachao"
+      ]
+    }
+  },
+  {
+    "id": "kw-cybercrime",
+    "target": {
+      "kind": "category",
+      "id": "cat-cybercrime"
+    },
+    "aliases": {
+      "en": [
+        "online fraud"
+      ],
+      "gu": [
+        "ઑનલાઇન છેતરપિંડી"
+      ],
+      "hi": [
+        "ऑनलाइन ठगी"
+      ],
+      "romanized": [
+        "cyber thagai",
+        "online dhokha"
+      ]
+    }
+  },
+  {
+    "id": "kw-senior-citizens",
+    "target": {
+      "kind": "category",
+      "id": "cat-senior-citizens"
+    },
+    "aliases": {
+      "en": [
+        "elder care"
+      ],
+      "gu": [
+        "વડીલોની મદદ"
+      ],
+      "hi": [
+        "बुजुर्ग सहायता"
+      ],
+      "romanized": [
+        "vadil madad",
+        "buzurg sahayata"
+      ]
+    }
+  },
+  {
+    "id": "kw-disaster-assistance",
+    "target": {
+      "kind": "category",
+      "id": "cat-disaster-assistance"
+    },
+    "aliases": {
+      "en": [
+        "disaster relief"
+      ],
+      "gu": [
+        "આપત્તિ રાહત"
+      ],
+      "hi": [
+        "आपदा राहत"
+      ],
+      "romanized": [
+        "aapatti sahay",
+        "aapda rahat"
+      ]
+    }
+  },
+  {
+    "id": "kw-roadside-assistance",
+    "target": {
+      "kind": "category",
+      "id": "cat-roadside-assistance"
+    },
+    "aliases": {
+      "en": [
+        "breakdown help"
+      ],
+      "gu": [
+        "રસ્તા પર મદદ"
+      ],
+      "hi": [
+        "सड़क पर मदद"
+      ],
+      "romanized": [
+        "rasta madad",
+        "sadak sahayata"
+      ]
+    }
+  },
+  {
+    "id": "kw-wildlife-rescue",
+    "target": {
+      "kind": "category",
+      "id": "cat-wildlife-rescue"
+    },
+    "aliases": {
+      "en": [
+        "wild animal rescue"
+      ],
+      "gu": [
+        "જંગલી પ્રાણી"
+      ],
+      "hi": [
+        "जंगली जानवर"
+      ],
+      "romanized": [
+        "vanyajiv bachav",
+        "jangli janwar"
+      ]
+    }
+  },
+  {
+    "id": "kw-veterinary-care",
+    "target": {
+      "kind": "category",
+      "id": "cat-veterinary-care"
+    },
+    "aliases": {
+      "en": [
+        "animal clinic"
+      ],
+      "gu": [
+        "પશુ દવાખાનું"
+      ],
+      "hi": [
+        "पशु अस्पताल"
+      ],
+      "romanized": [
+        "pashu davakhanu",
+        "pashu aspatal"
+      ]
+    }
+  },
+  {
+    "id": "kw-blood-banks",
+    "target": {
+      "kind": "category",
+      "id": "cat-blood-banks"
+    },
+    "aliases": {
+      "en": [
+        "blood centre"
+      ],
+      "gu": [
+        "બ્લડ બેન્ક"
+      ],
+      "hi": [
+        "ब्लड बैंक"
+      ],
+      "romanized": [
+        "rakt kendra",
+        "khoon bank"
+      ]
+    }
+  },
+  {
+    "id": "kw-public-utilities",
+    "target": {
+      "kind": "category",
+      "id": "cat-public-utilities"
+    },
+    "aliases": {
+      "en": [
+        "gas leak"
+      ],
+      "gu": [
+        "ગેસ લીક"
+      ],
+      "hi": [
+        "गैस रिसाव"
+      ],
+      "romanized": [
+        "gas leakage",
+        "gas risav"
+      ]
+    }
+  }
+]
